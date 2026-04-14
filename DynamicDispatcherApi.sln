@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.4.11626.88
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DynamicApiLibrary", "DynamicApiLibrary\DynamicApiLibrary.csproj", "{FC1ABE3E-DF4A-149A-0861-CB4319FD7A80}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DynamicDispatcherApi", "DynamicDispatcherAPI\DynamicDispatcherApi.csproj", "{11CDB58E-8CA5-76B1-DFD9-BB2B13D578C7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FC1ABE3E-DF4A-149A-0861-CB4319FD7A80}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC1ABE3E-DF4A-149A-0861-CB4319FD7A80}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FC1ABE3E-DF4A-149A-0861-CB4319FD7A80}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FC1ABE3E-DF4A-149A-0861-CB4319FD7A80}.Release|Any CPU.Build.0 = Release|Any CPU
+		{11CDB58E-8CA5-76B1-DFD9-BB2B13D578C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{11CDB58E-8CA5-76B1-DFD9-BB2B13D578C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{11CDB58E-8CA5-76B1-DFD9-BB2B13D578C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{11CDB58E-8CA5-76B1-DFD9-BB2B13D578C7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C28F9A47-23CB-48A8-ABAC-594D869967A3}
+	EndGlobalSection
+EndGlobal
